@@ -1,3 +1,6 @@
+> **此组件已迁入 TiffGetter 主仓库。** 后续开发和问题跟踪集中在主仓库。
+> [新目录](https://github.com/eryieryiya/TiffGetter/tree/main/engine) · [预览发布](https://github.com/eryieryiya/TiffGetter/releases/tag/monorepo-preview.1)
+
 # TiffGetter-Go
 
 TiffGetter 四项目重构中的 Go 采集执行器（方案 B：Go 采集内核 + Python sidecar）。
